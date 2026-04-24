@@ -1,11 +1,11 @@
+.claude/
 /backend/__pycache__
 /backend/venv/
 data/
-.env
-.env.local
-.env.production
 .env*.local
 /frontend/religious-chatbot/public/
 /frontend/religious-chatbot/node_modules/
 /frontend/religious-chatbot/eslint.config.js
 /frontend/religious-chatbot/package-lock.json
+config.bat
+node_modules
